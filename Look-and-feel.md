@@ -11,12 +11,18 @@ Because of this, hospitals should aim to follow a set of general standards. Hosp
 # Colors.
 
 White has a positive effect in the brain that indicates healing and pureness, therefore it’s a must to choose it as a main color. White also represents hygiene, which is why this color is a staple for hospitals and other healthcare industries.
-Blue is one of the rare shades that have an overall positive connotation throughout all cultures. Blue induces calmness, confidence, reliability, seriousness, and serenity. That apart, no matter how much ever you shift the color focus around the blue spectrum, all the shades depict positive attitude.
+Blue is one of the rare shades that have an overall positive connotation throughout all cultures. 
+
+Blue induces calmness, confidence, reliability, seriousness, and serenity. That apart, no matter how much ever you shift the color focus around the blue spectrum, all the shades depict positive attitude.
+
 Darker shades of blue, like indigo and purple, indicate royalty and prosperity in many cultures, which are in no way related to health and fitness. The lighter shades, on the other hand, belong to primary survival elements like water and the sky.
+
 While core medical websites are not very inclined towards using green, medical services like power yoga, health and the like, go for green as a complementary shade with white.
 While pink is not applicable to every medical website, those of baby care and maternity homes do great with this color. Pink depicts innocence and bliss. And it indicates sweetness. That is the reason light pink shades do extraordinarily good for these sections.
+
 Whichever color is used for medical website templates or website designs, light shades of the chosen color should be used. Lighter shades blend well with white and are better to read through; people do not quickly scan through and exit, just because their eyes got tired of scanning through.
 Healthcare sites showcase a variety of video storytelling. Facility tours, provider interviews, and treatment videos rank highly among prospective patients. The use of engaging and dramatic video as their hero statement on the homepage immediately captivates the viewer and promotes the feeling in the user on that Grand Cottbus Hospital has the solution to their health issues.
+
 Chances are that most of the patients don’t have medical degrees, so information needs to be be communicated in simple, digestible terms.
 
 Ideally, the website should have a menu of about 5-6 “top-level” items that sits at the top of your homepage. When the visitor hovers over each item, the menu can then expand to show additional “sub level” items, all of which can be clicked for additional information. This keeps the menu concise and the homepage clean, but offers a logical organization that can be followed by any visitor.
