@@ -1,5 +1,7 @@
 Hospitals must be mindful of the fact that a large majority of those visiting their website are experiencing an emergency or will need to find information very quickly prior to a visit.
+
 Because of this, hospitals should aim to follow a set of general standards. Hospital websites should absolutely:
+
 •	Be very easy to navigate quickly
 •	Present the most commonly accessed information and files from a central location
 •	Be fully accessible on mobile devices
