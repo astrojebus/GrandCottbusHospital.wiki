@@ -1,4 +1,14 @@
 # About Us
+Grand Cottbus Hospital has over two decades of experience in the healthcare sector, and is known for providing quality healthcare and valuable experience to all domestic and international patients. Our healthcare offerings are supported by a team of compassionate and dedicated medical professionals who have rich knowledge and experience in their respective domains.
+Since 2004, the hospital circle has been gradually expanded: 
+•	2004: New Hospital for Internal Medicine 
+•	2008: New Children’s Hospital 
+•	2013: New Hospital for Gynecology and Dermatology 
+•	2018: New Building for infectious diseases 
+•	2020 (planned): The new surgical clinic, which will set standards across Europe, will open and complete the clinic ring. 
+•	2024 (planned): New heart center, where cardiology, heart surgery and pediatric cardiology will be united under one roof and which will set new national standards.
+
+`at least one audio or video content.`
 
 # Find Your Doctor
 ![Find Your Doctor](https://images.unsplash.com/photo-1548101307-a757d5f06d27?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=700&q=60)
