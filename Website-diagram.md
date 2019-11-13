@@ -1,0 +1,1 @@
+Design diagram that specifies the website's views, areas and pages using the method described in the lecture slides about Website Design.
