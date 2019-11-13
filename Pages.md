@@ -3,6 +3,34 @@
 # Find Your Doctor
 ![Find Your Doctor](https://images.unsplash.com/photo-1548101307-a757d5f06d27?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=700&q=60)
 
+# Mission, Vision and Values 
+
+ 
+Our mission at GCH is to provide our patients, their families and our community with extraordinary healthcare service; to ensure peace of mind through high quality, compassionate treatment; and to deliver care beyond their expectations.
+Vision.
+To lead the region as a Healthcare Team by exceeding patient expectations through the advancement of quality medical services.
+STRATEGIC GOALS
+•Quality -Provide healthcare excellence through patient-centered care
+•People -Regional healthcare provider and employer of choice
+•Finance -Financial and operational improvement
+•Market Growth -Increasing market share through advancing medical services
+
+VALUES 
+Quality
+We strive to exceed the expectations of all of our customers by committing to deliver quality and value in every aspect of our work.
+We will enhance quality for all of our patients by educating them about their health and empowering them to be partners in their care.
+•Compassion
+We provide care with dignity, concern, kindness and a respect for the diversity of our community.
+•Teamwork
+We foster an atmosphere of trust, collegiality, collaboration, openness and cooperation.
+•Community Relationships
+We acknowledge our vital and dynamic role in our communities.
+We will foster growth and development in a manner that understands and serves their needs.
+•Fiscal and Operational Responsibility
+We provide responsible stewardship of our financial and human resources.
+
+
+
 # Phone Directory 
 
 Your hospital’s website should place your operating hours (for specific departments or offices), full address, phone number, email address(es), and any other contact location in a clear location on your site. This information could be accessible via your homepage, in a “Contact Us” link in your menu, and perhaps a sitewide footer.
