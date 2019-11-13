@@ -23,10 +23,14 @@ While core medical websites are not very inclined towards using green, medical s
 While pink is not applicable to every medical website, those of baby care and maternity homes do great with this color. Pink depicts innocence and bliss. And it indicates sweetness. That is the reason light pink shades do extraordinarily good for these sections.
 
 Whichever color is used for medical website templates or website designs, light shades of the chosen color should be used. Lighter shades blend well with white and are better to read through; people do not quickly scan through and exit, just because their eyes got tired of scanning through.
+
+# Video content
+
 Healthcare sites showcase a variety of video storytelling. Facility tours, provider interviews, and treatment videos rank highly among prospective patients. The use of engaging and dramatic video as their hero statement on the homepage immediately captivates the viewer and promotes the feeling in the user on that Grand Cottbus Hospital has the solution to their health issues.
 
 Chances are that most of the patients don’t have medical degrees, so information needs to be be communicated in simple, digestible terms.
 
+# Layout Guidelines
 Ideally, the website should have a menu of about 5-6 “top-level” items that sits at the top of your homepage. When the visitor hovers over each item, the menu can then expand to show additional “sub level” items, all of which can be clicked for additional information. This keeps the menu concise and the homepage clean, but offers a logical organization that can be followed by any visitor.
 Responsive design keeps patients and their families, who are often using their phones in a hurry, from having to scroll and pinch-zoom to find your hospital’s phone number or address. Investing in responsive design ensures that the hospital’s site provides a consistent experience to all visitors.
 
