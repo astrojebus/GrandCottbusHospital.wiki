@@ -13,9 +13,9 @@ Because of this, hospitals should aim to follow a set of general standards. Hosp
 # Colors.
 
 White has a positive effect in the brain that indicates healing and pureness, therefore it’s a must to choose it as a main color. White also represents hygiene, which is why this color is a staple for hospitals and other healthcare industries.
-Blue is one of the rare shades that have an overall positive connotation throughout all cultures. 
+This is the perfect color to enhance readability.
 
-Blue induces calmness, confidence, reliability, seriousness, and serenity. That apart, no matter how much ever you shift the color focus around the blue spectrum, all the shades depict positive attitude.
+Blue is one of the rare shades that have an overall positive connotation throughout all cultures. Blue induces calmness, confidence, reliability, seriousness, and serenity. That apart, no matter how much ever you shift the color focus around the blue spectrum, all the shades depict positive attitude.
 
 Darker shades of blue, like indigo and purple, indicate royalty and prosperity in many cultures, which are in no way related to health and fitness. The lighter shades, on the other hand, belong to primary survival elements like water and the sky.
 
