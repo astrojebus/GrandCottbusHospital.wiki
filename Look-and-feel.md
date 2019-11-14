@@ -24,10 +24,16 @@ While pink is not applicable to every medical website, those of baby care and ma
 
 Whichever color is used for medical website templates or website designs, light shades of the chosen color should be used. Lighter shades blend well with white and are better to read through; people do not quickly scan through and exit, just because their eyes got tired of scanning through.
 
-# Video content
+# Content
+## Video content
 
 Healthcare sites showcase a variety of video storytelling. Facility tours, provider interviews, and treatment videos rank highly among prospective patients. The use of engaging and dramatic video as their hero statement on the homepage immediately captivates the viewer and promotes the feeling in the user on that Grand Cottbus Hospital has the solution to their health issues.
 
+## Photography
+
+The site should feature dynamic images and color to engage the viewer. From carousels beneath the header to other images throughout the site, the consistent use of rich, colorful photography helps promote a sense of excitement and optimism.
+
+## Written content
 Chances are that most of the patients don’t have medical degrees, so information needs to be be communicated in simple, digestible terms.
 
 # Fonts
