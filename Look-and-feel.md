@@ -30,6 +30,10 @@ Healthcare sites showcase a variety of video storytelling. Facility tours, provi
 
 Chances are that most of the patients don’t have medical degrees, so information needs to be be communicated in simple, digestible terms.
 
+# Fonts
+
+In the healthcare industry, the role of the font is to portray professionalism and reliability without sacrificing readability.Modern Serif fonts that evoke strength and security (such as Arapey and Droid Serif) are often paired with Sans Serif ones (such as Roboto and Overpass), which conjure feelings of dynamism and professionalism.
+
 # Layout Guidelines
 Ideally, the website should have a menu of about 5-6 “top-level” items that sits at the top of your homepage. When the visitor hovers over each item, the menu can then expand to show additional “sub level” items, all of which can be clicked for additional information. This keeps the menu concise and the homepage clean, but offers a logical organization that can be followed by any visitor.
 Responsive design keeps patients and their families, who are often using their phones in a hurry, from having to scroll and pinch-zoom to find your hospital’s phone number or address. Investing in responsive design ensures that the hospital’s site provides a consistent experience to all visitors.
