@@ -36,6 +36,10 @@ The site should feature dynamic images and color to engage the viewer. From caro
 ## Written content
 Chances are that most of the patients don’t have medical degrees, so information needs to be be communicated in simple, digestible terms.
 
+# Icons
+
+Icon sets used in a medical site should be obvious and very intuitive so that users can easily understand what a particular icon represents. 
+
 # Fonts
 
 In the healthcare industry, the role of the font is to portray professionalism and reliability without sacrificing readability.Modern Serif fonts that evoke strength and security (such as Arapey and Droid Serif) are often paired with Sans Serif ones (such as Roboto and Overpass), which conjure feelings of dynamism and professionalism.
