@@ -53,9 +53,9 @@ Title:
 Sample
 
 
-** Contact us :
+** Contact us / About us :
 
-Name : 
+Name : Who we are
 
 Title:
 
