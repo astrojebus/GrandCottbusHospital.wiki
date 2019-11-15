@@ -23,4 +23,8 @@ Everyone can set an appointment with his or her personal information for a speci
 It will be great if anyone has access to his/her data . Isn't it ? But is that possible ? 
 Yes , we inform you that everyone can Manage appointments, communicate with providers, receive test results and request prescription renewals using this part . 
 
+## Private Nursing
+Getting consultation using online chat from experts of hospital to choose a proper private nurse that fits your requirements . 
+
+## Education and Training Center
 
