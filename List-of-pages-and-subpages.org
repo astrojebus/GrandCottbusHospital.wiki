@@ -1,100 +1,99 @@
 
-**  Homepage : 
+** 1 Grand Cottbus Hospital Homepage: 
 
-Name : 
-
-Title:
-
-Sample
+Name : index.html
 
 
+** 2 Request an appointment :
 
-** Health Information :
-
-Name : 
-
-Title:
-
-Sample
-
-** Find your Doctor :
-
-Name : 
-
-Title:
-
-Sample
+Name :  request-appointment.html
 
 
-** Request an appointment :
+** 3 Confirmation of appointment
 
-Name : 
-
-Title:
-
-Sample
+Name: confirmation-appointment.html
 
 
-** Private Nursing :
+** 4 Find your Doctor :
 
-Name : 
-
-Title:
-
-Sample
+Name : find-doctor.html
 
 
-** Career oppurtunities :
-
-Name : 
-
-Title:
-
-Sample
 
 
-** Contact us / About us :
+** 5 List of Doctors :
 
-Name : Who we are
-
-Title:
-
-Sample
+Name : doctors-list.html
 
 
-** Patient Dashboard :
+** 6 Careers:
 
-Name : 
-
-Title:
-
-Sample
+Name : careers.html
 
 
-** Hospital interior and exterior map :
+** 7 Careers List:
 
-Name : 
-
-Title:
-
-Sample
+Name : careers-list.html
 
 
-** Child Care :
 
-Name : 
+** 8 Donations :
 
-Title:
-
-Sample
+Name : donations.html
 
 
-** Education Programs :
+** 9 Donation Confirmation :
 
-Name : 
+Name : donation-confirmation.html
 
-Title:
 
-Sample
+
+** 10 Contact us  :
+
+Name : contact-us.html
+
+
+** 11 Maps :
+
+Name : maps.html
+
+
+** 12 Phone Directory :
+
+Name : phone-directory.html
+
+
+
+** 13 Information for prospective patients:
+
+Name : info-patients.html
+
+
+** 14 Payment and Finance:
+
+Name : payment-finance.html
+
+** 15 Common Forms:
+
+Name : forms.html
+
+** 16 Services:
+
+Name : services.html
+
+
+** 17 Education Programs:
+
+Name : education-programs.html
+
+
+** 18 Child care:
+
+Name : child-care.html
+
+** 19 Private Nursing:
+
+Name : private-nursing.html
+
 
 
