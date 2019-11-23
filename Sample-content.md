@@ -64,7 +64,23 @@ at least one SVG to be created by your web developers
 # Make an appointment
 # Medical Staff
 # Services
+
 # Payment 
+
+
+We offer our clients a variety of payment options. Please see a full list of all available options below.
+
+    VISA
+
+    MasterCard
+
+    American Express
+
+    Discover
+
+    Cash or Check
+
+
 
 # FAQ
 Why choose GCH?
