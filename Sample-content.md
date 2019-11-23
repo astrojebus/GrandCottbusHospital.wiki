@@ -62,7 +62,53 @@ at least one SVG to be created by your web developers
 
 
 # Make an appointment
+
+
+Urgent Appointments
+
+Please phone as early in the day as possible and advise that it is urgent. You may be assessed by our primary care nurse to determine the urgency. You will be booked with the first available doctor.
+
+In an emergency always call 000
+
+If you have an urgent, non-life-threatening health concern after hours, call the
+After Hours GP Helpline 1800 022 222 
+
 # Medical Staff
+
+Christina M. Pabelick, M.D.
+
+Anesthesiologist
+Departments
+
+    Children's Center
+    Pediatric and Adolescent Medicine
+    Anesthesiology and Perioperative Medicine
+
+Location
+
+    Rochester, Minnesota
+
+Languages
+English
+
+Douglas L. Packer, M.D.
+
+    Cardiac Electrophysiologist
+    Cardiologist
+    Internist
+
+Departments
+
+    Cardiovascular Medicine
+
+Location
+
+    Rochester, Minnesota
+
+Languages
+EnglishGerman
+
+
 # Services
 
 # Payment 
