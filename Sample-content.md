@@ -182,6 +182,10 @@ Designate my donation
 
     * Area Specific
 
+# Donations Billing and confirmation 
+   Billing Information
+
+   Payment Method
 # FAQ
 Why choose GCH?
 
