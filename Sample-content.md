@@ -138,6 +138,12 @@ Career Profiles
 * Dermatology
 * All Physician Specialities
 
+Learning Opportunities
+    Career Awareness
+    Internships
+    Training Programs
+    Research
+    Medical Residencies
 # FAQ
 Why choose GCH?
 
