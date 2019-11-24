@@ -31,7 +31,7 @@ Latest news and issues , Video Library and preventive guidelines to help people 
 Explore a varietyof easy-to-use health information and online tools. They can help identify where you fall within a range of health measurements and provide details on the cost of certain addictive and challenging health behaviors.
 
 
-##Child Care
+## Child Care
 Child life specialists provide support to children and teens to help them prepare for their medical experience. Services include health education, therapeutic play, developmental activities and emotional support to minimize any psychological trauma, stress and anxiety associated with hospitalization. In turn, children and teens are better able to cope with and master their healthcare experience.
 
 
@@ -44,3 +44,5 @@ For ease to use, there will be button to another page where it will ask you to f
 This web page gives starts with information about some job opportunities and careers offered by the hospital or known partners from the hospital.  It will be a filter options where you can filter the jobs by key words and one of the two locations. In here you can also subscribe to newsletters to be alerted if something new comes up that the user may be interested in. There is an informative text where it states the advantages of working with the hospital and the future opportunities that may develop with it.
 
 After filtering the information from the careers main page, the user will be redirected to this web page where an XML data file will display a list with the filtered jobs opportunities. If no filter was applied the page will display all the jobs that are available in the hospital.
+## Be in touch with Hospital 
+Using the contact us page , people can have access to data of phone numbers , map of hospital and list of doctors to be in touch with them whenever they want .
