@@ -29,6 +29,10 @@ Whichever color is used for medical website templates or website designs, light 
 
 Healthcare sites showcase a variety of video storytelling. Facility tours, provider interviews, and treatment videos rank highly among prospective patients. The use of engaging and dramatic video as their hero statement on the homepage immediately captivates the viewer and promotes the feeling in the user on that Grand Cottbus Hospital has the solution to their health issues.
 
+#Content List (XML Data File)
+
+To better display the jobs and careers information there must be placed a data file in the form of a list where the user can filter what he is looking for and have a smooth experience when he looks over all the opportunities that GCH is offering.
+
 ## Photography
 
 The site should feature dynamic images and color to engage the viewer. From carousels beneath the header to other images throughout the site, the consistent use of rich, colorful photography helps promote a sense of excitement and optimism.
