@@ -159,6 +159,20 @@ Learning Opportunities
 
     Medical Residencies
 
+# Donations
+<--!donations buttons to select the desired amount-->
+
+    * $50
+
+    * $100
+
+    * $500
+
+    * $1000
+
+    * Other Amount
+
+
 # FAQ
 Why choose GCH?
 
