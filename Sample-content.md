@@ -96,16 +96,24 @@ EnglishGerman
 #Education Programs
 #Child Care
 #Private Nursing
-#Contact us
+# Contact us
+![How can we help you?](https://thumbs.dreamstime.com/z/contact-us-doctor-writing-transparent-screen-contact-us-doctor-writing-transparent-screen-high-quality-99387751.jpg)
 #Maps
 
 # Phone Directory 
 
-Use the listings below to reach our most frequently requested departments and services. If you don't see what you're looking for, call the location's main number.
+Use the listings below to reach our most frequently requested departments and services. If you don't see what you're looking for, call the location's main number. 
+
+General Inquiries & Appointments
+ 1-000-GCH-1
+If you're experiencing a medical emergency, call 115 immediately.
 
 DEPARTMENTS & SERVICES            TELEPHONE
 
 Main Number                      310-423-3277
+Hospitality Services             310-423-3278
+Physician Locator/Referrals      310-423-3270
+
 
 # Payment 
 
