@@ -27,6 +27,13 @@ Yes , we inform you that everyone can Manage appointments, communicate with prov
 Getting consultation using online chat from experts of hospital to choose a proper private nurse that fits your requirements . 
 
 ## Education and Training Center
+Latest news and issues , Video Library and preventive guidelines to help people take care of themselves . 
+Explore a varietyof easy-to-use health information and online tools. They can help identify where you fall within a range of health measurements and provide details on the cost of certain addictive and challenging health behaviors.
+
+
+##Child Care
+Child life specialists provide support to children and teens to help them prepare for their medical experience. Services include health education, therapeutic play, developmental activities and emotional support to minimize any psychological trauma, stress and anxiety associated with hospitalization. In turn, children and teens are better able to cope with and master their healthcare experience.
+
 
 ## Donations
 The donations web page set up a default page where the different suggested donations amount are shown and a space to define another custom amount along with some information to where this money would exactly go. Also It will display a drop down list from where you can select where do you want to send your donation. Not only for people in need but for research in the hospital can be donated to.
