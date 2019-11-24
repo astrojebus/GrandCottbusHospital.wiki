@@ -117,11 +117,12 @@ General Inquiries & Appointments
  1-000-GCH-1
 If you're experiencing a medical emergency, call 115 immediately.
 
-DEPARTMENTS & SERVICES            TELEPHONE
 
-Main Number                      310-423-3277
-Hospitality Services             310-423-3278
-Physician Locator/Referrals      310-423-3270
+                 DEPARTMENTS & SERVICES            TELEPHONE
+
+                 Main Number                      310-423-3277
+                 Hospitality Services             310-423-3278
+                 Physician Locator/Referrals      310-423-3270
 
 
 # Payment 
