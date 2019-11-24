@@ -91,10 +91,34 @@ Location
 Languages
 EnglishGerman
 
+# Education Programs
+![Prevention](https://thumbs.dreamstime.com/z/hands-holding-heart-stethoscope-white-background-heart-illness-disease-protection-proactive-checkup-mind-diagnosis-111460309.jpg)
 
-# Services
-#Education Programs
-#Child Care
+The best healthcare is preventive healthcare. When conditions are caught quickly and treated appropriately, or prevented entirely, you can stay healthier and spend less on healthcare. Use these guidelines to help you achieve the best outcomes for your health at any age.
+
+Prevention Guidelines for Women 18 to 39
+Screening tests and vaccines are an important part of managing your health. A screening test is done to find diseases in people who don't have any symptoms. The goal is to find a disease early so lifestyle changes and checkups can reduce the risk of disease. Or the goal may be to find it early to treat it most effectively. Screening tests are not used to diagnose a disease. But they are used to see if more testing is needed. Health counseling is important, too. Below are guidelines for these, for women ages 18 to 39. Talk with your healthcare provider to make sure you’re up to date on what you need.
+
+    Screening	       Who needs it	    How often
+  Alcohol misuse        All adults        At routine exams
+  Blood pressure        All adults        Yearly checkup if your blood pressure is normal*
+  Breast cancer         All women in this age group should talk with their healthcare providers about 
+ 
+# Child Care
+![Child](https://thumbs.dreamstime.com/z/doctor-adjusting-intravenous-drip-little-child-hospital-parent-s-doctor-adjusting-intravenous-drip-little-child-145231784.jpg)
+
+Child Life Services
+Helping Children Cope with Hospitalization
+
+An assessment of a child's developmental level, response to separation, coping style, temperament and available family support leads to therapeutic interventions that seek to achieve the following five primary goals:
+Minimize fear and stress experienced by children, teens and their families regarding their hospital experiences
+Support the patient's emotional, social and cognitive growth in the context of his or her family, culture and developmental stage
+Enhance the patient's understanding of medical procedures and diagnoses using age-appropriate techniques
+Support patients and families to continue everyday living experiences as much as possible
+Provide age-appropriate and safe play environments
+
+
+
 # Private Nursing
 ![Private Nursing](https://thumbs.dreamstime.com/z/senior-walks-help-her-nurse-inside-nursing-home-spanish-island-mallorca-open-doors-day-activity-to-151453968.jpg)
 
