@@ -1,1 +1,1 @@
-Welcome to the GrandCottbusHospital wiki!
+Welcome to the Grand Cottbus Hospital wiki! 
