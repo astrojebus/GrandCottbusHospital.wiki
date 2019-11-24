@@ -107,6 +107,8 @@ Ask a General Question or Provide Feedback using our Mailservice and send your c
 We're here for you, 24 hours a day. You can also have us call you back at your convenience.
 
 #Maps
+![Floor plan ](https://www.midcoasthealth.com/findus/images/floorplans-2012/floorplans-level3.jpg)
+Did not found your desired department ? Use hospital floor plan to ease access them . 
 
 # Phone Directory 
 ![Phone Directory ](https://thumbs.dreamstime.com/z/white-background-color-image-differential-focus-colour-image-telephone-directory-yellow-pages-telephone-book-phone-book-phone-112027411.jpg)
