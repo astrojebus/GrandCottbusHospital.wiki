@@ -147,8 +147,10 @@ Use the listings below to reach our most frequently requested departments and se
 
 # Video Library
 Browse our extensive video library by clinical area and watch short videos to learn about a wide range of conditions, typical screenings and tests for diagnoses, and treatment options that may be available to you. 
-                Click below link to see the Video
-[![Video](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=vCORDl4bqDE)
+
+                                  Click below link to see the Video
+
+[![Video](https://thumbs.dreamstime.com/z/people-shape-tape-group-flash-mob-57311238.jpg)](https://www.youtube.com/watch?v=vCORDl4bqDE)
 
 
 General Inquiries & Appointments
