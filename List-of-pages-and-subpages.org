@@ -23,7 +23,7 @@ Name : find-doctor.html
 
 ** 5 List of Doctors :
 
-Name : doctors-list.html
+Name : doctors-list.html   ( using XML )
 
 
 ** 6 Careers:
@@ -55,12 +55,12 @@ Name : contact-us.html
 
 ** 11 Maps :
 
-Name : maps.html
+Name : maps.html   ( using SVG )
 
 
 ** 12 Phone Directory :
 
-Name : phone-directory.html
+Name : phone-directory.html  ( using XML )
 
 
 
