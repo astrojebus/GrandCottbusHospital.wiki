@@ -98,6 +98,14 @@ EnglishGerman
 #Private Nursing
 # Contact us
 ![How can we help you?](https://thumbs.dreamstime.com/z/contact-us-doctor-writing-transparent-screen-contact-us-doctor-writing-transparent-screen-high-quality-99387751.jpg)
+
+How can we help you? 
+
+Ask a General Question or Provide Feedback using our Mailservice and send your comments to GCH@GCH.DE .
+
+                                 Need More Help?
+We're here for you, 24 hours a day. You can also have us call you back at your convenience.
+
 #Maps
 
 # Phone Directory 
