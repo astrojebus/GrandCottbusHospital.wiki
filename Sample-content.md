@@ -100,9 +100,9 @@ Prevention Guidelines for Women 18 to 39
 Screening tests and vaccines are an important part of managing your health. A screening test is done to find diseases in people who don't have any symptoms. The goal is to find a disease early so lifestyle changes and checkups can reduce the risk of disease. Or the goal may be to find it early to treat it most effectively. Screening tests are not used to diagnose a disease. But they are used to see if more testing is needed. Health counseling is important, too. Below are guidelines for these, for women ages 18 to 39. Talk with your healthcare provider to make sure you’re up to date on what you need.
 
     Screening	       Who needs it	    How often
-  Alcohol misuse        All adults        At routine exams
-  Blood pressure        All adults        Yearly checkup if your blood pressure is normal*
-  Breast cancer         All women in this age group should talk with their healthcare providers about 
+
+    Alcohol misuse        All adults        At routine exams
+    Blood pressure        All adults        Yearly checkup if your blood pressure is normal*
  
 # Child Care
 ![Child](https://thumbs.dreamstime.com/z/doctor-adjusting-intravenous-drip-little-child-hospital-parent-s-doctor-adjusting-intravenous-drip-little-child-145231784.jpg)
@@ -143,11 +143,12 @@ Did not found your desired department ? Use hospital floor plan to ease access t
 # Phone Directory 
 ![Phone Directory ](https://thumbs.dreamstime.com/z/white-background-color-image-differential-focus-colour-image-telephone-directory-yellow-pages-telephone-book-phone-book-phone-112027411.jpg)
 
-Use the listings below to reach our most frequently requested departments and services. If you don't see what you're looking for, call the location's main number. 
+Use the listings below to reach our most frequently requested departments and services. If you don't see what you're looking for, call the location's main number.
+
 # Video Library
 Browse our extensive video library by clinical area and watch short videos to learn about a wide range of conditions, typical screenings and tests for diagnoses, and treatment options that may be available to you. 
-![Video ](https://cdn.staywell.com/video/V1049fhi.mp4)
-
+                Click below link to see the Video
+[![Video](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=vCORDl4bqDE)
 
 
 General Inquiries & Appointments
