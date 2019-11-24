@@ -160,6 +160,8 @@ Learning Opportunities
     Medical Residencies
 
 # Donations
+![Donations in GCH](https://www.pexels.com/photo/hands-people-friends-communication-45842/)
+![Donations in GCH 2](https://unsplash.com/photos/K0E6E0a0R3A)
 <--!donations buttons to select the desired amount-->
 
     * $50
