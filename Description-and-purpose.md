@@ -28,3 +28,12 @@ Getting consultation using online chat from experts of hospital to choose a prop
 
 ## Education and Training Center
 
+## Donations
+The donations web page set up a default page where the different suggested donations amount are shown and a space to define another custom amount along with some information to where this money would exactly go. Also It will display a drop down list from where you can select where do you want to send your donation. Not only for people in need but for research in the hospital can be donated to.
+
+For ease to use, there will be button to another page where it will ask you to fill a form with the billing information and payment information.
+
+## Careers
+This web page gives starts with information about some job opportunities and careers offered by the hospital or known partners from the hospital.  It will be a filter options where you can filter the jobs by key words and one of the two locations. In here you can also subscribe to newsletters to be alerted if something new comes up that the user may be interested in. There is an informative text where it states the advantages of working with the hospital and the future opportunities that may develop with it.
+
+After filtering the information from the careers main page, the user will be redirected to this web page where an XML data file will display a list with the filtered jobs opportunities. If no filter was applied the page will display all the jobs that are available in the hospital.
