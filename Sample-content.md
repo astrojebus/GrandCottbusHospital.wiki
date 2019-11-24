@@ -95,7 +95,13 @@ EnglishGerman
 # Services
 #Education Programs
 #Child Care
-#Private Nursing
+# Private Nursing
+![Private Nursing](https://thumbs.dreamstime.com/z/senior-walks-help-her-nurse-inside-nursing-home-spanish-island-mallorca-open-doors-day-activity-to-151453968.jpg)
+
+                                        EXPERT CARE FOR EVERY ILLNESS
+   WE OFFER TAILORED MEDICAL CARE BY A DEDICATED TEAM OF EXPERIENCED REGISTERED NURSES. WHAT’S MORE, WE MATCH THAT 
+   EXPERIENCE TO INDIVIDUAL PATIENT NEEDS AND ILLNESSES. IT RESULTS IN A BESPOKE CARE PLAN FOR EACH AND EVERY PATIENT.
+
 # Contact us
 ![How can we help you?](https://thumbs.dreamstime.com/z/contact-us-doctor-writing-transparent-screen-contact-us-doctor-writing-transparent-screen-high-quality-99387751.jpg)
 
@@ -106,7 +112,7 @@ Ask a General Question or Provide Feedback using our Mailservice and send your c
                                  Need More Help?
 We're here for you, 24 hours a day. You can also have us call you back at your convenience.
 
-#Maps
+# Maps
 ![Floor plan ](https://www.midcoasthealth.com/findus/images/floorplans-2012/floorplans-level3.jpg)
 Did not found your desired department ? Use hospital floor plan to ease access them . 
 
