@@ -127,6 +127,16 @@ We offer our clients a variety of payment options. Please see a full list of all
     Cash or Check
 
 
+# Careers in GHC
+
+#Jobs Filter
+
+Career Profiles
+* Physicians
+* Health Professionals
+* Non Medical Professionals
+* Dermatology
+* All Physician Specialities
 
 # FAQ
 Why choose GCH?
