@@ -39,23 +39,6 @@ We will foster growth and development in a manner that understands and serves th
 •Fiscal and Operational Responsibility
 We provide responsible stewardship of our financial and human resources.
 
-
-
-# Phone Directory 
-
-Your hospital’s website should place your operating hours (for specific departments or offices), full address, phone number, email address(es), and any other contact location in a clear location on your site. This information could be accessible via your homepage, in a “Contact Us” link in your menu, and perhaps a sitewide footer.
-By making this information easily accessible and clear, you’re ensuring that those coming to your site in the event of an emergency can come to your hospital quickly, and without fumbling around with your menu or additional pages to find your phone number or other information.
-
-Phone Numbers
-GCH Hospital Main Line
-502-562-3000 or toll-free 800-891-0947
-GCH Hospital’s Patient & Family Relations Department
-502-562-3775
-GCH Brown Cancer Center
-502-562-HOPE (4673) or 855-562-4673 
-
-
-
 # Common Forms
 at least one page based on an XML data file (
 at least one SVG to be created by your web developers
@@ -113,7 +96,14 @@ EnglishGerman
 #Education Programs
 #Child Care
 #Private Nursing
-#
+#Contact us
+#Maps
+#Phone Directory 
+Use the listings below to reach our most frequently requested departments and services. If you don't see what you're looking for, call the location's main number.
+
+DEPARTMENTS & SERVICES            TELEPHONE
+
+Main Number                      310-423-3277
 
 # Payment 
 
