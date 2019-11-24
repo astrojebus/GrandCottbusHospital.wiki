@@ -144,6 +144,11 @@ Did not found your desired department ? Use hospital floor plan to ease access t
 ![Phone Directory ](https://thumbs.dreamstime.com/z/white-background-color-image-differential-focus-colour-image-telephone-directory-yellow-pages-telephone-book-phone-book-phone-112027411.jpg)
 
 Use the listings below to reach our most frequently requested departments and services. If you don't see what you're looking for, call the location's main number. 
+# Video Library
+Browse our extensive video library by clinical area and watch short videos to learn about a wide range of conditions, typical screenings and tests for diagnoses, and treatment options that may be available to you. 
+![Video ](https://cdn.staywell.com/video/V1049fhi.mp4)
+
+
 
 General Inquiries & Appointments
  1-000-GCH-1
