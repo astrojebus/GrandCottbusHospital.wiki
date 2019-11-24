@@ -129,21 +129,35 @@ We offer our clients a variety of payment options. Please see a full list of all
 
 # Careers in GHC
 
-#Jobs Filter
+# Jobs Filter
 
 Career Profiles
-* Physicians
-* Health Professionals
-* Non Medical Professionals
-* Dermatology
-* All Physician Specialities
+    Physicians
+
+    Health Professionals
+
+    Non Medical Professionals
+
+    Dermatology
+
+    All Physician Specialties
+    
+    Emergency Medicine
+
+    Family Medicine
+
 
 Learning Opportunities
     Career Awareness
+
     Internships
+
     Training Programs
+
     Research
+
     Medical Residencies
+
 # FAQ
 Why choose GCH?
 
