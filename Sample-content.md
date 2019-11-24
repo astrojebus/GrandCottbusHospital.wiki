@@ -128,6 +128,7 @@ We offer our clients a variety of payment options. Please see a full list of all
 
 
 # Careers in GHC
+![Careers in GHC](https://images.unsplash.com/photo-1571102325569-2ce36b41071b?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1950&q=80)
 
 # Jobs Filter
 
