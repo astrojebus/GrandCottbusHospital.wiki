@@ -95,7 +95,9 @@ Please phone as early in the day as possible and advise that it is urgent. You m
 
 In an emergency always call 000
 
-If you have an urgent, non-life-t# Medical Staff
+If you have an urgent, non-life-t
+
+# Medical Staff
 
 Christina M. Pabelick, M.D.
 
@@ -179,11 +181,18 @@ Ask a General Question or Provide Feedback using our Mailservice and send your c
 We're here for you, 24 hours a day. You can also have us call you back at your convenience.
 
 # Maps
+
+SVG IMAGE OF THE PLAN
+
 ![Floor plan ](https://www.midcoasthealth.com/findus/images/floorplans-2012/floorplans-level3.jpg)
 Did not found your desired department ? Use hospital floor plan to ease access them . 
+SVG IMAGE OF THE PLAN
 
 # Phone Directory 
+
 ![Phone Directory ](https://thumbs.dreamstime.com/z/white-background-color-image-differential-focus-colour-image-telephone-directory-yellow-pages-telephone-book-phone-book-phone-112027411.jpg)
+
+XML FILE FOR PHONE NUMBERS
 
 Use the listings below to reach our most frequently requested departments and services. If you don't see what you're looking for, call the location's main number.
 
