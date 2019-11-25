@@ -95,7 +95,6 @@ Please phone as early in the day as possible and advise that it is urgent. You m
 
 In an emergency always call 000
 
-If you have an urgent, non-life-t
 
 # Medical Staff
 
