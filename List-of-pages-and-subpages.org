@@ -8,6 +8,10 @@ Name : index.html
 
 Name :  request-appointment.html
 
+** 3 FAQ:
+
+Name :  faq.html
+
 
 
 ** 4 Find your Doctor :
