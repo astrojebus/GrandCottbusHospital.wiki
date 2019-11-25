@@ -82,9 +82,12 @@ We will foster growth and development in a manner that understands and serves th
 We provide responsible stewardship of our financial and human resources.
 
 # Common Forms
-at least one page based on an XML data file (
-at least one SVG to be created by your web developers
 
+Here you will find all your form available for your visit.
+
+Please download this and print it.
+
+[Medical Form 1](https://github.com/astrojebus/GrandCottbusHospital/issues/2#issue-527803728)
 
 # Make an appointment
 
