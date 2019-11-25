@@ -14,6 +14,47 @@ Since 2004, the hospital circle has been gradually expanded:
 # Find Your Doctor
 ![Find Your Doctor](https://images.unsplash.com/photo-1548101307-a757d5f06d27?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=700&q=60)
 
+
+ LINK > Allergy & Immunology
+ LINK > Anesthesiology
+ LINK > Audiology
+
+### Medical Staff
+
+Christina M. Pabelick, M.D.
+
+Anesthesiologist
+Departments
+
+    Children's Center
+    Pediatric and Adolescent Medicine
+    Anesthesiology and Perioperative Medicine
+
+Location
+
+    Rochester, Minnesota
+
+Languages
+English
+
+Douglas L. Packer, M.D.
+
+    Cardiac Electrophysiologist
+    Cardiologist
+    Internist
+
+Departments
+
+    Cardiovascular Medicine
+
+Location
+
+    Rochester, Minnesota
+
+Languages
+EnglishGerman
+
+
 # Mission, Vision and Values 
 
  
@@ -54,10 +95,7 @@ Please phone as early in the day as possible and advise that it is urgent. You m
 
 In an emergency always call 000
 
-If you have an urgent, non-life-threatening health concern after hours, call the
-After Hours GP Helpline 1800 022 222 
-
-# Medical Staff
+If you have an urgent, non-life-t# Medical Staff
 
 Christina M. Pabelick, M.D.
 
@@ -90,7 +128,10 @@ Location
     Rochester, Minnesota
 
 Languages
-EnglishGerman
+EnglishGermanhreatening health concern after hours, call the
+After Hours GP Helpline 1800 022 222 
+
+
 
 # Education Programs
 ![Prevention](https://thumbs.dreamstime.com/z/hands-holding-heart-stethoscope-white-background-heart-illness-disease-protection-proactive-checkup-mind-diagnosis-111460309.jpg)
