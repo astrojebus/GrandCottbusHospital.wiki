@@ -9,10 +9,6 @@ Name : index.html
 Name :  request-appointment.html
 
 
-** 3 Confirmation of appointment
-
-Name: confirmation-appointment.html
-
 
 ** 4 Find your Doctor :
 
